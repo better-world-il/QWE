@@ -1,0 +1,14 @@
+{
+    "version":  "1.0.0",
+    "file":  "Claudevri-Setup.exe",
+    "size":  1310720,
+    "sha256":  "5b0119cb0eefb10b02760b7ac8f55778e766c8c935e72fd7bc06af61dc16e077",
+    "signature":  "ji5zphqJhRnr4l2b3WPQImsxtzQAf+AYYsqP1dI1eVXMZSUPqlhdvNM/7SalEwGwwXwUQwSN+EDbkT96EQ/rvR2rtOOd+Wz0vBo7FM/KQhz7h/Lz2gTl/E1NDBzpt8hoMaMMded/2jnap85FtScRZMNkF4tm0loQ3SGdFgkVJsZ0uyI/0FeUAES76mRSn5Iz9lOwkfVWJZjOugzI5ULob6SI+rmsnxFJ073U8UBVXZX/LsnciRup4EOWKmABKUht5quHVF36TV9aUm/Op/o3Ha9rnJ3iwDcxsiIqaJ6n51gHage7Lq/bbzGfJJHVFAOowX+eNcmcY2bgE115jad3zGS5UfC9uV57UyOGiEC++HDuqu4Mp7rTscFwe6lxpsZokVLef4mruGhxMFPaPBUJp4YptO5GMUlxdZ+/XsXPDz+PG8kqlpMbiZzqXDhDOX1gWC5+9yc203XYV+SlJ2g3oIvpELFXBtX/lVyqY4cV0nyzRn9Og/7fCrxyzfiWsXLx",
+    "parts":  [
+                  {
+                      "name":  "Claudevri-Setup.exe.001",
+                      "size":  1310720,
+                      "sha256":  "5b0119cb0eefb10b02760b7ac8f55778e766c8c935e72fd7bc06af61dc16e077"
+                  }
+              ]
+}
