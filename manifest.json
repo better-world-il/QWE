@@ -1,14 +1,14 @@
 {
     "version":  "1.0.0",
     "file":  "Claudevri-Setup.exe",
-    "size":  1310720,
-    "sha256":  "5b0119cb0eefb10b02760b7ac8f55778e766c8c935e72fd7bc06af61dc16e077",
-    "signature":  "ji5zphqJhRnr4l2b3WPQImsxtzQAf+AYYsqP1dI1eVXMZSUPqlhdvNM/7SalEwGwwXwUQwSN+EDbkT96EQ/rvR2rtOOd+Wz0vBo7FM/KQhz7h/Lz2gTl/E1NDBzpt8hoMaMMded/2jnap85FtScRZMNkF4tm0loQ3SGdFgkVJsZ0uyI/0FeUAES76mRSn5Iz9lOwkfVWJZjOugzI5ULob6SI+rmsnxFJ073U8UBVXZX/LsnciRup4EOWKmABKUht5quHVF36TV9aUm/Op/o3Ha9rnJ3iwDcxsiIqaJ6n51gHage7Lq/bbzGfJJHVFAOowX+eNcmcY2bgE115jad3zGS5UfC9uV57UyOGiEC++HDuqu4Mp7rTscFwe6lxpsZokVLef4mruGhxMFPaPBUJp4YptO5GMUlxdZ+/XsXPDz+PG8kqlpMbiZzqXDhDOX1gWC5+9yc203XYV+SlJ2g3oIvpELFXBtX/lVyqY4cV0nyzRn9Og/7fCrxyzfiWsXLx",
+    "size":  1321984,
+    "sha256":  "511f97f90dda83eb795154349cdf95e9914b2b5aea4a206f2c1c354da934cf50",
+    "signature":  "rrqqesa/jwgwf1s5TqBGxn+Q2gvacgjyJ+KoD3O5raIy1KJ7jaJaXvuAl4RC/W1EHCMAJjX7s883AXjxxmrpGqsd6LsYKPYLk8MFhYNX0i/bqXyc2ud7J6c6bQ8uWQnoCDYLcDzHib9Iyw/kWBfuZijzScesM7iFSwxx2OSYzpaW4Gun/JbvD8+3kb41Ld/cmsJvZNYGCuE0IIcGSOyYWLu1DidM7F7D9MvXbGg+Mg+wYmfMbT3ky70G/rF3rxEHQfPLXmGG/7Lbv+8Z77v0XpuRpWze/xj33Ox7WfnQyG7rxsXCBj188XSC1WoJp6wuNz/J4PHgH/G8sH6sbTJjJUS2fNzHu3rHjea/zP668Qh6hG69mAydTEr+BxIEtQU4Ypi0p+bYRQbBdrYx7oG3VBF3YpkJ40TluXsWS2qY7EwrK6ySIRyEOV6b7uTr+t+83wsPGlZ/idNyXUL+0UymhVFxshaoNxCpjP1D9eQ2iAqlCUfSzC3mBWzwCL2WuHLL",
     "parts":  [
                   {
                       "name":  "Claudevri-Setup.exe.001",
-                      "size":  1310720,
-                      "sha256":  "5b0119cb0eefb10b02760b7ac8f55778e766c8c935e72fd7bc06af61dc16e077"
+                      "size":  1321984,
+                      "sha256":  "511f97f90dda83eb795154349cdf95e9914b2b5aea4a206f2c1c354da934cf50"
                   }
               ]
 }
